@@ -30,7 +30,7 @@ export function Hero() {
 
             <div className="flex flex-wrap gap-4 pt-8">
               <Link
-                href="https://github.com/peterVoid"
+                href="https://github.com/haikalprasetyaalhakim"
                 target="_blank"
                 className="flex items-center gap-3 bg-[#00ff9d] text-black px-8 py-3 font-bold text-lg shadow-[4px_4px_0px_#000] hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all border border-black"
               >

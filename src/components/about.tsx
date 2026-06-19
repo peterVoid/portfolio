@@ -27,12 +27,14 @@ const skills = [
   "React",
   "Next.js",
   "Node.js",
+  "Bun",
   "PostgreSQL",
   "Tailwind CSS",
   "Prisma",
   "Drizzle ORM",
   "MySQL",
   "Express.js",
+  "Hono.js",
   "Better Auth",
 ];
 
@@ -65,24 +67,8 @@ export function About() {
             </h3>
             <div className="space-y-6 text-zinc-600 dark:text-zinc-400 font-medium leading-relaxed text-lg">
               <p>
-                Hi, I'm Haikal — a 5th year Software Engineering student who
+                Hi, I'm Haikal — a 6th year Software Engineering student who
                 loves building web applications with modern technologies.
-              </p>
-            </div>
-          </motion.div>
-
-          <motion.div
-            variants={item}
-            className="p-8 md:p-10 bg-white dark:bg-[#0d1514] border-[3px] border-black dark:border-zinc-800 hover:border-[#00ff9d] transition-colors duration-300 group shadow-[8px_8px_0px_#000] dark:shadow-none hover:shadow-[4px_4px_0px_#000] hover:translate-x-[2px] hover:translate-y-[2px]"
-          >
-            <h3 className="text-2xl font-black text-foreground mb-6 flex items-center gap-3 group-hover:text-[#00ff9d] transition-colors">
-              <span className="w-3 h-3 bg-[#00ff9d] inline-block border border-black" />{" "}
-              Experience
-            </h3>
-
-            <div className="flex items-center justify-center h-[200px] border-2 border-dashed border-zinc-300 dark:border-zinc-800 rounded-lg group-hover:border-[#00ff9d]/30 transition-colors">
-              <p className="text-zinc-500 font-mono text-sm">
-                Waiting for new adventures...
               </p>
             </div>
           </motion.div>
